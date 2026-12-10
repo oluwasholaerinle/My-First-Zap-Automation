@@ -1,1 +1,1 @@
-Picture of my Zapier automation workflow.
+This folder contains a visual copy of my published weather automation workflow created using Zapier. It provides a visual reference for how the automation is structured.
